@@ -41,15 +41,11 @@ location : Nigeria 🇳🇬
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <h3>🎵 <a href="https://github.com/Echo4-4/dotbeat">DotBeat</a></h3>
 A music-streaming web app. I'm working on it as part of a team.
 </td>
-<td width="33%" valign="top">
-<h3>📝 <a href="https://github.com/Favakin/Survey-Form">Survey-Form</a></h3>
-A web form for collecting survey responses.
-</td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <h3>🕵️ Steganography</h3>
 Practising hiding data in images with Python, plus a CTF challenge.
 </td>

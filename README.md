@@ -81,8 +81,8 @@ Practising hiding data in images with Python, plus a CTF challenge.
 <br><br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Favakin/Favakin/output/snake-dark.svg">
-  <img alt="Snake contribution graph" src="https://raw.githubusercontent.com/Favakin/Favakin/output/snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Favakin/Favakin/output/commit-invaders-dark.svg">
+  <img alt="Commit Invaders" src="https://raw.githubusercontent.com/Favakin/Favakin/output/commit-invaders.svg" width="100%">
 </picture>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=100&section=footer" width="100%" alt="" />
